@@ -1,3 +1,4 @@
-# IR mobile (MCI/Irancell/Rightel) — 2026-11-29 21:27 UTC
-# 1 configs
+# IR mobile (MCI/Irancell/Rightel) — 2026-11-30 14:18 UTC
+# 2 configs
 vless://019832a7-9376-445a-ba66-76ee9df0685d@185.112.56.83:8443?mode=auto&path=/48hvv8hg7bnJhg71xcdRE32?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&encryption=none&ext
+vmess://eyJhZGQiOiJncjQ3LW11bHRpLmFkZWxwaW5nLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI5MTkxN2U2My03NWMzLTRiOWYtOTcyMS1lYTA5MTY5MTliNDkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJJUkFOX1YyUElOR0AiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
