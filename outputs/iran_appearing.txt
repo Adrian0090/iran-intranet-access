@@ -1,38 +1,20 @@
 # Iranian-exit (≥2/3 GeoIP APIs confirmed) — websites will see you as in Iran
 # Recommended: majority vote across 3 independent GeoIP services.
 Use this if you need your exit IP to appear Iranian to external sites.
-# Generated: 2026-12-03 03:00 UTC | 31 configs
+# Generated: 2026-12-03 16:03 UTC | 13 configs
 #
 # NOT included: armenian_bridge configs — those show Armenian IPs to sites.
 
-vless://527f6910-3c0e-42e2-906a-d6a56af5e646@87.107.163.210:443?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=chrome&insecure=0&pcs=&sni=www.samsung.com&pbk=CUe3Qw6CvVCc9gsjA9XdeaFOgx_CG6JAxF7e8a229G0&sid=c54f76cc#@VPsave
+vless://02156f38-8366-429c-8b60-0d8038cafe63@45.81.18.34:443?security=reality&encryption=none&pbk=ioufLXV7_DfXZ1oomDTaUMxdduFNWI-j4Ssa3QuME0Q&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.aparat.com&sid=bcf760#@Vip_Security
+vless://96926602-5aa5-45d1-8731-cf7ef576c641@81.12.33.93:32455?security=reality&encryption=none&pbk=nq89w7HuqL3kv5KKnFSq1C6cM8_v1Xn9jS-0dLtgcD4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=2a49d879340db0da#MTMVPN
 vless://2f1dd0d3-9425-4d1f-81eb-48102a97b183@ir2.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=aefc7f3722#@VPsave
-vless://3152dbc1-a5ea-4583-9561-93f6d8cb1ac3@cl.northbookway.shop:9090?encryption=none&security=reality&sni=play.google.com&fp=chrome&pbk=PjrfeECmiwCprZuCEwKnBMHR-DrMsJD3grImGepVpE0&sid=875f583f92dbd40e&type=grpc&authority=&serviceName=grpc-main-2026&mode=gun#🇮🇷235637
-vless://34dfc454-6e27-4a6e-a3a1-a3bf01b8aa36@trt5.mobileemdad.top:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=trt5.mobileemdad.top#@ConfigV2RayNG
-vless://35cc6f82-09f0-4890-841b-7e44355705a4@de.trackless.sbs:19444?security=reality&encryption=none&pbk=gU7zZLaPvCNsgvu4DFSo7K6wD47Al2IWDqtHCjkKyXs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=44ae4d30a085848f#@mehrosaboran
-vless://5409ee7c-e70f-4231-a671-6eeb1374b5d3@cl.northbookway.shop:7070?encryption=none&security=reality&type=grpc&headerType=none&serviceName=grpc-dl-2026&mode=gun&sni=cloudflare.com&fp=chrome&pbk=INnIJQ4gsbqBTiLltkFGsSTE0pWSUYvIqWFf9KtHfzY&sid=2006495ca4229803#@VPsave
-vless://41bcd5ea-f90c-4227-ab6f-23de50b0a226@test.electrowizard.ir:5566?mode=auto&path=/&security=reality&encryption=none&pbk=h0x6NgjJ74LUvMlu3Iz7QsFYNjTG9LzZ3sdNalmJrwY&host=aparat.com&fp=chrome&type=xhttp&sni=aparat.com&sid=ef7377a43eb6a6d4#@V2ray_confiig
-vless://7e108c2b-19e7-4b65-865b-2871b1ef4316@ir9.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=cbe2503ffd040d#@V2rayNPVTConfig
-vless://97d60c52-b933-4cf9-bd6d-15af8f9c9f87@ustun.pedramhost.ir:27132?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=play.google.com&fp=chrome&pbk=fJgfoeTonZ3FfIXETWnn65nJeuioFkRcwlqFzwlAlwU&sid=25e1eaeece23a4ca#@VPsave
-vless://6bf83eb4-6e1a-49e7-b966-30de57239621@nl1.melkban24.ir:3102?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.vttlu-JKxHijJDTOT5WyFwDkTKSIeXOqeZr6IRxyci0&host=Copy_Shode_az_Chanel0111Net&headerType=none&type=tcp&flow=xtls-rprx-vision#@sora1co
-vless://c719556f-f509-41c2-927f-bb92dbdffac6@kir2kos.captain-na.com:31701?security=reality&encryption=none&pbk=dRxUwM7VjEKrj2zWNAiH4-lwwaQUkLJwH_jxwnFJQGc&host=technolife.com&headerType=http&fp=chrome&spx=/&type=tcp&sni=www.cloudflare.com&sid=9909df59bd6a3835#@ICV2RAY
-vless://ae6033bf-dc42-48fc-8913-ed011a5fb78b@asliirmm.g44mozgh.ir:2015?security=reality&encryption=none&pbk=1SUtP_zHtwsdemBIUHGRwFdY2G94kDUB_C_lNPEMr28&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=99f79b1ad4f47fa2#vpnsal
 vless://3a28b401-2b8b-4567-b1ff-ab25f146902d@ir7.mobileemdad.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=play.google.com&fp=chrome&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&sid=f88610dd&type=tcp&headerType=none#🇮🇷236187
-vless://5331050a-259c-414f-80e6-7bf10517217b@tun1.pcapps.ir:8021?security=reality&encryption=none&pbk=3VKs9HG9EgsB69ppfvFEJcXiO5MDOvvQOByDD2HceXQ&headerType=none&fp=chrome&type=tcp&sni=amp-api-edge.apps.apple.com&sid=b7e45d3a65bfc319#@VPsave
-vless://dc40b457-239d-493e-ba98-5e6e9b358597@mojigr.fusetea.ir:1102?encryption=none&security=reality&sni=www.aparat.com&fp=chrome&pbk=r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU&sid=886cff912766c2d1&type=xhttp&path=/&mode=packet-up#@v2ray_configs_pools
+vless://41bcd5ea-f90c-4227-ab6f-23de50b0a226@test02.electrowizard.ir:5565?mode=auto&path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=MYqLevTK85yKyNkMGnghN3oFxOiRv8NGu8Jy6q9VICc&host=aparat.com&fp=chrome&type=xhttp&sni=aparat.com&sid=2436862e3af52511#@B2Hub
+vless://8dd0c62b-1dbb-4801-9cc4-f32d962a6444@de.storevpn.shop:22452?security=reality&encryption=none&pbk=rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=afe2fadccfee4514#@VPsave
+vless://4e2246aa-e475-4522-bb64-b30078ae24d2@cl.northbookway.shop:9090?encryption=none&security=reality&sni=play.google.com&fp=chrome&pbk=PjrfeECmiwCprZuCEwKnBMHR-DrMsJD3grImGepVpE0&sid=875f583f92dbd40e&type=grpc&authority=&serviceName=grpc-main-2026&mode=gun#[🇮🇷]t.me/v2ray_configs_pools
 vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
 vless://a7f4c93a-98e1-4835-82f0-0571f8378d14@185.143.233.5:443?path=%2Fchat%3Fed%3D128&security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=1&host=hn.8lack.ir&fp=firefox&type=ws&allowInsecure=1&sni=hn.8lack.ir#@Vip_Security
-vless://deadfa24-decd-53ed-b188-17df774f2c56@37.32.44.70:443?security=tls&type=ws&path=/pl/tr/2/l/w/7c2ie+VcbhljCIE9&host=vod.ufduiudud.site&alpn=http/1.1&pcs=fc0c5a6d1f82a4a1d2b01ff17aa0574a8a016cacce4b8d82a422765f0048a146&sni=asset.aparat.com&fp=chrome&encryption=none#⚡09
-vless://30fcec7f-164b-465c-87f4-b93784a6056b@185.226.140.140:8880?path=/&security=none&encryption=none&host=azsv1.drpingservice.com&type=ws#@hopev2ray🤍
+vless://445a4c86-9cab-46d3-9d9e-ec7107be688b@185.208.174.236:80?security=none&encryption=none&headerType=none&type=tcp#@Vip_Security
+vless://01f93877-3307-4e73-ba4c-592d4489a9ea@inexall.cloudvipgamefall.ir:8080?security=tls&encryption=none&insecure=0&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=newnexip1.nexvpnfun.com#@Shh_Proxy-New⁴
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
-vless://886c8b75-9aa6-47c0-901a-a7cdd60881e1@dl1-de1.penguin-easyconnet.ir:443?encryption=none&security=tls&type=ws&headerType=none&path=/games/fortnite&host=dl1-de1.penguin-easyconnet.ir&sni=dl1-de1.penguin-easyconnet.ir&fp=chrome#@VPsave
-vless://73e08fcb-a0c7-45d0-b55d-f78c903c64a6@dl3.gooniforoshi.fun:443?path=/download.php&security=tls&encryption=none&insecure=0&host=dl3.gooniforoshi.fun&type=ws&allowInsecure=0&sni=dl3.gooniforoshi.fun#@VPsave
-vless://8c561eb2-f643-49ce-b5b6-81690ec268c0@b2n.ir:2087?mode=auto&path=/FiShChIpS&security=tls&encryption=none&extra={
-vless://58ea8326-65e1-4848-9ee6-cb6bc8753ba5@www.zula.ir:443?mode=multi&security=tls&encryption=none&type=grpc&serviceName=@VPNCUSTOMIZE,@VPNCUSTOMIZE&sni=V2ray-Napsternet-Irancell-Iran-Fair.Varzesh3-CDN.site#MTN+ZULA+@vpnsal
-vless://21d557b8-36cd-4e5b-983f-e94e933001a3@tun.pannexo.ir:2053?mode=auto&path=/&security=tls&encryption=none&insecure=0&host=tun2.pannexo.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=tun2.pannexo.ir#@confing_v2rayy
-vless://222fe674-5ab5-47a1-a971-713ed9d12026@armi.pesfifa.monster:16791?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=cloud.ir&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=armi.pesfifa.monster#@ICV2RAY
-vless://2402a18b-77f3-4346-db46-4284cb037bb3@snapp.ir:2087?path=/BetForward&security=tls&encryption=none&host=cdn.xelira.ir&fp=chrome&type=ws&sni=cdn.xelira.ir#@VpnCostumer+|+بیا+تو+وصل+باش+💙
-vless://9e4f2282-d27b-47be-867e-de555f5f62e2@adgof.mgodping12.xyz:2087?encryption=none&security=tls&fp=chrome&alpn=h2,http/1.1,h3&type=grpc#@v2ray_configs_pools
-vless://d5a52dfd-abe1-48aa-bd94-e3f9e0b46e43@ir5.aghasalar.ir:443?path=/irnew1&security=tls&encryption=none&insecure=0&host=ir5.aghasalar.ir&type=ws&allowInsecure=0&sni=ir5.aghasalar.ir
-vless://e6f9dd0e-8375-49ad-a9c1-5c43b7efbd26@apiapi1.gold-temas.com:2093?mode=auto&path=/&security=tls&alpn=h2,http/1.1&encryption=none&extra={
-vless://83e56eb0-0876-4647-8ff2-e408cf4247e3@DETUN.PRIMESELL.IR:3535?security=tls&type=ws&path=/&host=ttuit.aitseller.ir&sni=pars.aitseller.ir&fp=chrome&encryption=none#🇩🇪02
+vless://2d1f141c-b527-41e7-9d10-2c6326961826@tunir.helpower.ir:51901?security=none&encryption=mlkem768x25519plus.native.0rtt.3Vks4I9NLH0Yy-P_AQPuphPYLCttQgDPWnxTLnHE9yc&host=/?Telegram#ᴛᴇʟᴇɢʀᴀᴍ
