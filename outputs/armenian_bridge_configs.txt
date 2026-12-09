@@ -1,4 +1,2 @@
-# Armenian corridor bridge (all) — 2026-12-08 14:51 UTC
-# 2 configs
-vless://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@92.246.136.172:443?fp=chrome&security=reality&sni=dl-cdn.alpinelinux.org&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&type=tcp#AhmadV2ray
-vless://713142c9-ad09-4894-b35c-645423f3f6c9@mirror.embrofree.org:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&fp=chrome&type=tcp&sni=dl-cdn.alpinelinux.org#@v2ray313
+# Armenian corridor bridge (all) — 2026-12-09 00:17 UTC
+# 0 configs
