@@ -1,12 +1,8 @@
-# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-27 10:42 UTC
-# 10 configs
+# IR-exit + VLESS Reality (best DPI resistance) — 2026-12-27 18:49 UTC
+# 6 configs
 vless://6767f87f-47d7-44de-bffd-ca7e44fb6cc8@185.112.59.226:443?security=reality&encryption=none&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=d823f610fcf74b22#Tel@MARAMBASHI
 vless://0d214272-943f-43f7-bc3a-175aada1ab1e@svnport.Etsal1.sbs:9090?security=reality&encryption=none&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&headerType=none&fp=chrome&type=tcp&sni=www.jetbrains.com&sid=6479e7998e395eb9#@VPsave
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=chrome&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#@V2ray_confiig
 vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?mode=stream-one&path=/static/app/v3&security=reality&encryption=none&extra={
+vless://0681b691-b175-478a-9796-00871ed51097@5.180.27.115:443?flow=xtls-rprx-vision&security=reality&sni=b2b.kcell.kz&fp=chrome&pbk=WfkaNoUxwX80x7KQATuZ_IvrnneSVlvUkJf__70FmkI&sid=e90fa548c3a1a7de#@proxy_online_net
 vless://27adf238-8358-482a-b72f-b3139d497cf3@cpu.mehranpccomp.com:2086?mode=stream-one&path=/explore&security=reality&encryption=none&extra={
-vless://8210959e-a12c-b0ed-37cb-7301e8fb7479@onix.pingfoor12ms.qzz.io:5007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#Channel
-vless://9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692@trt2.mobileemdad.top:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=trt2.mobileemdad.top#@mehrosaboran
-vless://8f50a6b9-1123-4da9-8b34-fce0cb3af464@apex.nexulio.ir:52366?security=reality&encryption=mlkem768x25519plus.native.0rtt.e26s8PnWyj3SLLK2oZm8aQmxtracKcomczF5L56OjS4&pbk=jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=1208b05f4390f91c#@bored_vpn
-vless://7c755b59-d9c8-4045-93d3-2f9e0ae7560b@star-tunn4.nuzqav.ir:2012?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=2d530eb0927d527d#@VPsave
-vless://f0f14b89-87df-e739-9b95-74f6f8d93e74@onix.pingfoor12ms.qzz.io:9007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#@FarazV2ray
