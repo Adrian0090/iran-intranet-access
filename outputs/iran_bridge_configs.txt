@@ -1,3 +1,2 @@
-# Armenia→Iran bridge-verified — 2026-12-29 20:57 UTC
-# 1 configs
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#🇷🇺
+# Armenia→Iran bridge-verified — 2026-12-30 11:11 UTC
+# 0 configs
