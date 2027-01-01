@@ -1,3 +1,4 @@
-# Armenia→Iran bridge-verified — 2026-12-31 20:41 UTC
-# 1 configs
+# Armenia→Iran bridge-verified — 2027-01-01 11:45 UTC
+# 2 configs
+vless://cdf0bf29-5fd4-4dbe-bc10-66475dd18d58@46.226.166.62:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=france-hello.fastlanehosting.ru&pbk=_I6mV1wKXw9xBgGnrbtK93ZAXfCVl1J_7Sp6tw24YF0&sid=12abcab07c9dfbd3&fp=chrome&spx=/#[223470]
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#@MDvpnSEC
