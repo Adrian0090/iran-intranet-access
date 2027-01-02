@@ -1,15 +1,12 @@
 # Iranian-exit (≥2/3 GeoIP APIs confirmed) — websites will see you as in Iran
 # Recommended: majority vote across 3 independent GeoIP services.
 Use this if you need your exit IP to appear Iranian to external sites.
-# Generated: 2027-01-02 10:46 UTC | 8 configs
+# Generated: 2027-01-02 19:03 UTC | 5 configs
 #
 # NOT included: armenian_bridge configs — those show Armenian IPs to sites.
 
-vless://ce9ddb14-9b3b-0554-be57-67fc5ddf2401@185.143.235.245:443?path=/de&security=tls&encryption=none&insecure=0&host=cdn.awextr.ir&type=ws&allowInsecure=0&sni=cdn.awextr.ir#@Capoit
-vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
-vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
-vless://4c66df42-6c41-4c20-ad3e-d793d2ca80c2@snapp.ir:2087?encryption=none&type=ws&host=ir.velianers.ir&path=/assets&security=tls&fp=chrome&sni=ir.velianers.ir&alpn=http/1.1#@meliproxyy
+vless://8bcdddb3-3154-49e1-ab64-1998e1131c02@t1.valfena.ir:8080?mode=auto&path=/b4920d9c064cfe38c0021723&security=reality&encryption=none&pbk=ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA&fp=chrome&type=xhttp&sni=aparat.com&sid=5ba803414e918143#چنل
 vless://a7f4c93a-98e1-4835-82f0-0571f8378d14@185.143.233.5:443?path=%2Fchat%3Fed%3D128&security=tls&alpn=h2,http%2F1.1&encryption=none&insecure=1&host=hn.8lack.ir&fp=firefox&type=ws&allowInsecure=1&sni=hn.8lack.ir#@Vip_Security
+vless://bcbb541b-6e85-4115-a26a-8cf67eca09cf@185.143.233.233:443?path=%2Fvoip&security=tls&encryption=none&insecure=1&host=pishparda.ir&fp=chrome&type=ws&allowInsecure=1&sni=pishparda.ir#@Vip_Security
 vless://c70ddc43-3031-4594-b4fc-aa4d4681754a@185.143.233.235:2087?encryption=none&security=tls&type=ws&headerType=none&path=/&host=de2.faso-gafe.ir&sni=de2.faso-gafe.ir&fp=chrome#🇮🇷256800
-vless://8c561eb2-f643-49ce-b5b6-81690ec268c0@b2n.ir:2087?mode=auto&path=/FiShChIpS&security=tls&encryption=none&extra={
-vless://7359c5d9-072f-4173-9556-c87f02acc4a1@Snapp.ir:8880?encryption=none&host=a.novatechservices.ir&path=/&security=none&type=ws#🇮🇷256660
+vless://4c66df42-6c41-4c20-ad3e-d793d2ca80c2@snapp.ir:2087?encryption=none&type=ws&host=ir.velianers.ir&path=/assets&security=tls&fp=chrome&sni=ir.velianers.ir&alpn=http/1.1#@meliproxyy
